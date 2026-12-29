@@ -1,10 +1,10 @@
 # Suryansh Mishra · Code
 
-> Coding portfolio of Suryansh Mishra, an AI engineer in Noida, India, and the co-founder and CTO of Alethman. He builds LLM agents, RAG pipelines and the systems under them.
+> Coding portfolio of Suryansh Mishra, co-founder and CTO of Alethman, in Noida, India. He builds LLM agents, RAG pipelines and the systems under them.
 
 ## Who he is
 
-Suryansh Mishra is an AI engineer from Noida, India. He is the co-founder and CTO of Alethman, where he built the engine that follows how news stories form and spread, and a forward deployed engineer at InboxKit. He studies computer science at UPES with a minor in AI from IIT Ropar, contributes to Rocket.Chat, and has won three national hackathons. He also paints and writes poetry.
+Suryansh Mishra is the co-founder and CTO of Alethman, a defense technology company. He lives in Noida, India. He took a major in AI and machine learning at IIT Ropar, studies computer science at UPES, and has 25 merged pull requests in open source projects, eight of them in Rocket.Chat. He also paints and writes poetry.
 
 ## What this site contains
 
@@ -13,7 +13,7 @@ Suryansh Mishra is an AI engineer from Noida, India. He is the co-founder and CT
 
 ## His other sites
 
-- [suryanshmishra.com](https://suryanshmishra.com/): his home, an open world where each structure leads to one of his sites
+- [suryanshmishra.com](https://suryanshmishra.com/): his official website: who he is, his work, record and games
 - [About Suryansh Mishra](https://suryanshmishra.com/about/): who he is, in plain text
 - [Art](https://art.suryanshmishra.com/): art portfolio and shop
 - [Bonfire](https://bonfire.suryanshmishra.com/): his blog of poems and thoughts
